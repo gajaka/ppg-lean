@@ -1,0 +1,80 @@
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:8:10: error: unexpected identifier; expected prec
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:16:4: error(lean.invalidField): Invalid field `prefix`: The environment does not contain `BatchRevalidation.Window.prefix`, so it is not possible to project the field `prefix` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:16:16: error(lean.invalidField): Invalid field `left`: The environment does not contain `BatchRevalidation.Window.left`, so it is not possible to project the field `left` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:16:27: error(lean.invalidField): Invalid field `middle`: The environment does not contain `BatchRevalidation.Window.middle`, so it is not possible to project the field `middle` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:16:39: error(lean.invalidField): Invalid field `right`: The environment does not contain `BatchRevalidation.Window.right`, so it is not possible to project the field `right` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:16:50: error(lean.invalidField): Invalid field `suffix`: The environment does not contain `BatchRevalidation.Window.suffix`, so it is not possible to project the field `suffix` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:19:11: error: `left` is not a field of structure `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:20:11: error: `right` is not a field of structure `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:28:2: error: No goals to be solved
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:27:15: warning: declaration uses `sorry`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:27:21: warning: This simp argument is unused:
+  adjust
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [total, rows, observe]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:32:18: error(lean.invalidField): Invalid field `right`: The environment does not contain `BatchRevalidation.Window.right`, so it is not possible to project the field `right` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:33:54: error(lean.invalidField): Invalid field `sameAccount`: The environment does not contain `BatchRevalidation.Window.sameAccount`, so it is not possible to project the field `sameAccount` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:34:4: error: No goals to be solved
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:35:54: error(lean.invalidField): Invalid field `sameAccount`: The environment does not contain `BatchRevalidation.Window.sameAccount`, so it is not possible to project the field `sameAccount` from an expression
+  w
+of type `Window`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:33:29: warning: declaration uses `sorry`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:33:35: warning: This simp argument is unused:
+  adjust
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [balances, balance, rows, observe, w.sameAccount, ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:33:67: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [balances, balance, rows, adjust, observe, w.sameAccount]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:35:35: warning: This simp argument is unused:
+  adjust
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [balances, balance, rows, observe, w.sameAccount, ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:35:67: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [balances, balance, rows, adjust, observe, w.sameAccount]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:64:56: warning: declaration uses `sorry`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:61:8: warning: declaration uses `sorry`
+/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean:64:62: warning: This simp argument is unused:
+  adjust
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [shapeOnly, dependency, observe, rows, List.map_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BatchRevalidation.total_fixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BatchRevalidation.balances_fixed' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BatchRevalidation.reuse_sound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BatchRevalidation.semantic_scope_covered' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'BatchRevalidation.recheck_count' depends on axioms: [propext, Classical.choice, Quot.sound]

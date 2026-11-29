@@ -1,0 +1,21 @@
+LEDGER_SELECTION E1=C9,C10
+LEDGER_SELECTION E2=C9,C10
+LEDGER_SELECTION E3=C9,C10
+LEDGER_SELECTION E4=C4,C5,C6,C10
+LEDGER_SELECTION E5=C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12
+LEDGER_SELECTION E6=C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_amount_sort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_account_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_shard_rejoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_rename_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.state_scope_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.exportScope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

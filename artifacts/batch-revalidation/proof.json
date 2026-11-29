@@ -1,0 +1,50 @@
+{
+  "status": "PASSED",
+  "command": [
+    "/Users/gajaka/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+    "/Users/gajaka/projects/ppg-lean-ledger-publish-20261129/examples/ledger-observables/CompensatingUpdate.lean"
+  ],
+  "cwd": "/Users/gajaka/projects/ppg-lean-v4.37.0-rc1",
+  "wall_seconds": 1.118596708,
+  "source_sha256": "e4ac7ebdf48a5848cd15b9272dd32d59404eb8bc7981c1995c368ba29fc50703",
+  "imported_ledger_source_sha256": "b631cb37e4a0f9cf61154a2536f76b5f3cd52c39ddd57978c3eed9af1f43ed71",
+  "recheck": [
+    "C3",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "axioms": {
+    "BatchRevalidation.total_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BatchRevalidation.balances_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BatchRevalidation.reuse_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BatchRevalidation.semantic_scope_covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BatchRevalidation.recheck_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BatchRevalidation.contents_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "dependency_scope": "Existing matching PPG/Mathlib cache; existing ledger source compiled fresh as a standalone import. No full fresh library build or independent kernel replay."
+}

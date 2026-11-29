@@ -1,0 +1,7 @@
+BATCH_CORRECTION_RECHECK=C3,C10,C11,C12
+'BatchRevalidation.total_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchRevalidation.balances_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchRevalidation.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchRevalidation.semantic_scope_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchRevalidation.recheck_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatchRevalidation.contents_change' depends on axioms: [propext, Classical.choice, Quot.sound]

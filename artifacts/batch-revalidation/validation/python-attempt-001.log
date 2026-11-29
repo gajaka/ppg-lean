@@ -1,0 +1,12 @@
+test_compensation_changes_contents_but_keeps_total_and_account_balances (tests.test_batch_revalidation.BatchTests) ... ok
+test_correction_cannot_change_another_field (tests.test_batch_revalidation.BatchTests) ... ok
+test_cross_account_net_zero_is_insufficient (tests.test_batch_revalidation.BatchTests) ... ok
+test_registered_candidates_and_independent_sql (tests.test_batch_revalidation.BatchTests) ... ok
+test_schema_roundtrip_requires_every_business_field_and_order (tests.test_batch_revalidation.BatchTests) ... ok
+test_sql_integer_overflow_is_rejected (tests.test_batch_revalidation.BatchTests) ... ok
+test_sql_oracle_matches_all_predicates_on_signed_empty_and_duplicate_data (tests.test_batch_revalidation.BatchTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK

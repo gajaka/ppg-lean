@@ -1068,33 +1068,28 @@ encoded infinite-model family. For concrete infinite systems, open work includes
 constructing repair witnesses or refutations and identifying classes with
 computable decisions and work bounds.
 
-## Rechecking transaction data after changes
+## Revalidating a large posting batch
 
-Sorting transactions changes their order, but their total value stays the
-same. The [transaction example](examples/ledger-observables/README.md) shows
-which checks need to run again after a change and which previous results
-can safely be kept. Lean proves the rules used to skip checks.
+The [batch scenario](examples/ledger-observables/README.md) processes one million
+synthetic postings with numeric transaction/account IDs and integer amounts.
+It covers partition rewrites, storage-schema changes, compensating amount
+updates, late postings, duplicate replay and corrupted outputs.
 
-Here is a small example, with amounts in cents:
+A compensating update changes two amounts on the same account while preserving
+their total and every final account balance. The records are no longer a
+permutation. Lean proves which existing certificates survive that update;
+an independent SQLite implementation recomputes all twelve checks on every
+candidate output. An offsetting change across different accounts must be
+rejected even when the grand total is unchanged.
 
-```text
-Before sorting: Ana +100 (09:00), Marko +20 (10:00), Ana +50 (11:00)
-After sorting:  Marko +20 (10:00), Ana +50 (11:00), Ana +100 (09:00)
-
-Total: 170 -> 170                 Keep the previous result.
-Account totals: Ana=150, Marko=20  Keep the previous result.
-Time order and first transaction  Check again: both have changed.
+```sh
+python3 examples/ledger-observables/batch_demo.py --output /tmp/posting-batch-review.json
 ```
 
-Run it with `python3 examples/ledger-observables/demo.py` to see the actual
-records, the retained results and the two checks repeated after sorting.
-
-The full example has twelve checks, six kinds of change and 100,000 test
-records. For the first four changes, it repeats 10 checks instead of 48.
-A direct approach given the same preservation proofs skips the same checks.
-See the [measurements, trust boundary and limitations](artifacts/ledger-observables/RESULT.md).
-This standalone study does not change the canonical library audit inventory
-or the results of the earlier closed protocol studies.
+This is an authored, single-denomination engineering workload, not customer
+banking data or a claim of production/accounting validity. PPG and direct
+semantic transfer receive identical evidence. The earlier
+[100,000-record study](artifacts/ledger-observables/RESULT.md) remains available.
 
 ## Author
 
