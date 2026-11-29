@@ -31,6 +31,17 @@ DEPENDENCY = {
 }
 
 
+def validate_ledger(xs: Ledger) -> None:
+    """Enforce the Lean domain at the unverified Python input boundary."""
+    if type(xs) is not tuple:
+        raise ValueError("A ledger must be an immutable tuple")
+    for t in xs:
+        if type(t) is not Tx or any(type(x) is not int for x in t):
+            raise ValueError("Every record must be Tx with four exact integer fields")
+        if t.id < 0 or t.time < 0:
+            raise ValueError("IDs and timestamps must be natural numbers")
+
+
 @dataclass(frozen=True)
 class References:
     total: int
@@ -93,6 +104,7 @@ class Evaluator:
 
 
 def references(xs: Ledger) -> References:
+    validate_ledger(xs)
     e = Evaluator(xs)
     return References(sum(e.amounts), len(xs), max(e.amounts, default=None),
                       tuple(sorted(e.balances.items())), tuple(sorted(e.counts.items())),
@@ -101,6 +113,7 @@ def references(xs: Ledger) -> References:
 
 
 def full_check(xs: Ledger, r: References) -> dict[str, bool]:
+    validate_ledger(xs)
     e = Evaluator(xs)
     return {c: e.check(c, r) for c in CERTS}
 
@@ -146,6 +159,12 @@ class InvalidEvidence(ValueError):
 
 
 def validate_evidence(edit: str, before: Ledger, after: Ledger, offset: int) -> str:
+    try:
+        validate_ledger(after)
+    except ValueError as exc:
+        raise InvalidEvidence(str(exc)) from exc
+    if type(offset) is not int:
+        raise InvalidEvidence("Account translation requires an exact integer offset")
     if edit in PERMUTATIONS:
         if Counter(before) != Counter(after):
             raise InvalidEvidence("Actual output is not an exact-record permutation")

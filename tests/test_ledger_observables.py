@@ -152,6 +152,26 @@ class LedgerObservableTests(unittest.TestCase):
         a, b = Tx(1, 0, 1, 0), Tx(2, 0, 1, 0)
         self.assertEqual(transform("E5", (a, b, a)), (b, a))
 
+    def test_float_values_cannot_enter_integer_certificate_domain(self):
+        origin = certify((Tx(1, 0, 2**53, 0), Tx(2, 0, 1, 1)))
+        bad = tuple(t._replace(amount=float(t.amount)) for t in origin.ledger)
+        # Python int/float equality would let these keys pass a raw Counter test,
+        # despite a different floating-point sum. The type guard must reject them.
+        self.assertEqual(Counter(origin.ledger), Counter(bad))
+        self.assertNotEqual(sum(t.amount for t in bad), origin.refs.total)
+        with self.assertRaises(InvalidEvidence):
+            selective_check(origin, "E1", bad)
+        with self.assertRaises(ValueError):
+            full_check(bad, origin.refs)
+
+    def test_negative_id_or_time_and_fractional_rename_are_rejected(self):
+        with self.assertRaises(ValueError):
+            certify((Tx(-1, 0, 1, 0),))
+        with self.assertRaises(ValueError):
+            certify((Tx(1, 0, 1, -1),))
+        with self.assertRaises(InvalidEvidence):
+            selective_check(self.origin, "E4", self.output("E4"), offset=1000.0)
+
 
 if __name__ == "__main__":
     unittest.main()

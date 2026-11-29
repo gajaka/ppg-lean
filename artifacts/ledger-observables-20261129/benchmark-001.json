@@ -1,0 +1,1393 @@
+{
+  "schema": "ppg-authored-ledger-observable-comparison-v1",
+  "status": "PASSED_INDEPENDENT_FULL_CHECKS",
+  "records": 100000,
+  "seed": 20261129,
+  "source_digest_sha256": "6a9bfe354fc2cc67eeebf7ac2566ead5b83ed0e64e0ded8d5bccf5ce84179263",
+  "commit": "175b009bca0b1564b0d1c690837fe0624a4aad35",
+  "python": "3.9.6",
+  "machine": "arm64",
+  "input_sha256": {
+    "tools/ledger_observables.py": "22adbc8a202fb5b3d3b1937e266cd1eccd9148899473df51e34726c1c8780b99",
+    "tools/run_ledger_observables.py": "f53f841ae7a2845b8cb5afb72ca7e7f07d7b26ee873d09affa2fdd38154b36f9",
+    "tests/test_ledger_observables.py": "62eb07822e716e7155af1d75a26a0955598b35bc14fef5b6d6798078a8f9e17e",
+    "examples/ledger-observables/LedgerObservables.lean": "b631cb37e4a0f9cf61154a2536f76b5f3cd52c39ddd57978c3eed9af1f43ed71",
+    "artifacts/ledger-observables-20261129/proof-scope.json": "94a23f4942d9e62bfd88b38094963cb95843d405aab97644ad3f03685a1caa4e"
+  },
+  "shared_setup_seconds": {
+    "generation": 0.06903337499999998,
+    "initial_full_certification": 0.0666005,
+    "audit_digest": 0.033650417000000016
+  },
+  "cases": {
+    "E1": {
+      "records_after": 100000,
+      "transform_seconds_shared": 0.01381625000000003,
+      "independent_full_oracle_seconds": 0.029098834000000018,
+      "full_truth": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": false,
+        "C11": true,
+        "C12": true
+      },
+      "trials": [
+        {
+          "repetition": 0,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.02705912499999996,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 0,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.013946832999999992,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 0,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.014453084000000005,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.016494209000000037,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.019672959000000045,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.049388624999999964,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.019521999999999984,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 2,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.04240020799999994,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.016852666999999988,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        }
+      ],
+      "median_validation_seconds": {
+        "full": 0.04240020799999994,
+        "ppg": 0.016494209000000037,
+        "direct": 0.019521999999999984
+      },
+      "median_end_to_end_seconds": {
+        "full": 0.05621645799999997,
+        "ppg": 0.030310459000000067,
+        "direct": 0.033338250000000014
+      },
+      "no_missed_false_predicate": true
+    },
+    "E2": {
+      "records_after": 100000,
+      "transform_seconds_shared": 0.0074442919999999635,
+      "independent_full_oracle_seconds": 0.04640774999999997,
+      "full_truth": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "trials": [
+        {
+          "repetition": 0,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.04338420799999998,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 0,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.018156959000000028,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 0,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.019210999999999978,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.02129787500000002,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.01453541700000005,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.03656999999999999,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.013528541999999977,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 2,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.03331754100000006,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.013606374999999948,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        }
+      ],
+      "median_validation_seconds": {
+        "full": 0.03656999999999999,
+        "ppg": 0.018156959000000028,
+        "direct": 0.01453541700000005
+      },
+      "median_end_to_end_seconds": {
+        "full": 0.044014291999999955,
+        "ppg": 0.02560125099999999,
+        "direct": 0.021979709000000014
+      },
+      "no_missed_false_predicate": true
+    },
+    "E3": {
+      "records_after": 100000,
+      "transform_seconds_shared": 0.05147079199999993,
+      "independent_full_oracle_seconds": 0.04090495900000002,
+      "full_truth": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "trials": [
+        {
+          "repetition": 0,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.034270582999999966,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 0,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.01260354099999994,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 0,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.01303433399999998,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.012496958000000058,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.01456995800000005,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 1,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.039440042000000064,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.012913208000000065,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        {
+          "repetition": 2,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.037628500000000065,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.015243165999999864,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        }
+      ],
+      "median_validation_seconds": {
+        "full": 0.037628500000000065,
+        "ppg": 0.01260354099999994,
+        "direct": 0.01303433399999998
+      },
+      "median_end_to_end_seconds": {
+        "full": 0.089099292,
+        "ppg": 0.06407433299999987,
+        "direct": 0.06450512599999991
+      },
+      "no_missed_false_predicate": true
+    },
+    "E4": {
+      "records_after": 100000,
+      "transform_seconds_shared": 0.06555645799999987,
+      "independent_full_oracle_seconds": 0.03930141600000003,
+      "full_truth": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": false,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": false,
+        "C11": true,
+        "C12": true
+      },
+      "trials": [
+        {
+          "repetition": 0,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.03781329099999997,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 0,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03692637500000018,
+          "checked": [
+            "C4",
+            "C5",
+            "C6",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C7",
+            "C8",
+            "C9",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_account_translation"
+        },
+        {
+          "repetition": 0,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.03672945800000016,
+          "checked": [
+            "C4",
+            "C5",
+            "C6",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C7",
+            "C8",
+            "C9",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_account_translation"
+        },
+        {
+          "repetition": 1,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03637912500000007,
+          "checked": [
+            "C4",
+            "C5",
+            "C6",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C7",
+            "C8",
+            "C9",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_account_translation"
+        },
+        {
+          "repetition": 1,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.0367431250000001,
+          "checked": [
+            "C4",
+            "C5",
+            "C6",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C7",
+            "C8",
+            "C9",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_account_translation"
+        },
+        {
+          "repetition": 1,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.037755916000000056,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.03660670799999988,
+          "checked": [
+            "C4",
+            "C5",
+            "C6",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C7",
+            "C8",
+            "C9",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_account_translation"
+        },
+        {
+          "repetition": 2,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.037815040999999994,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03774879199999992,
+          "checked": [
+            "C4",
+            "C5",
+            "C6",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C7",
+            "C8",
+            "C9",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_account_translation"
+        }
+      ],
+      "median_validation_seconds": {
+        "full": 0.03781329099999997,
+        "ppg": 0.03692637500000018,
+        "direct": 0.03672945800000016
+      },
+      "median_end_to_end_seconds": {
+        "full": 0.10336974899999984,
+        "ppg": 0.10248283300000005,
+        "direct": 0.10228591600000003
+      },
+      "no_missed_false_predicate": true
+    },
+    "E5": {
+      "records_after": 100000,
+      "transform_seconds_shared": 0.007020958000000022,
+      "independent_full_oracle_seconds": 0.03560604199999995,
+      "full_truth": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "trials": [
+        {
+          "repetition": 0,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.03537779200000002,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 0,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03531270799999997,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 0,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.035880042000000056,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 1,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03599125000000014,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 1,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.03522045800000018,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 1,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.0357242499999999,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.03528583399999996,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 2,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.03420758299999993,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.034813874999999994,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        }
+      ],
+      "median_validation_seconds": {
+        "full": 0.03537779200000002,
+        "ppg": 0.03531270799999997,
+        "direct": 0.03528583399999996
+      },
+      "median_end_to_end_seconds": {
+        "full": 0.04239875000000004,
+        "ppg": 0.04233366599999999,
+        "direct": 0.04230679199999998
+      },
+      "no_missed_false_predicate": true
+    },
+    "E6": {
+      "records_after": 100001,
+      "transform_seconds_shared": 0.00028287499999990473,
+      "independent_full_oracle_seconds": 0.03480745900000004,
+      "full_truth": {
+        "C1": false,
+        "C2": false,
+        "C3": false,
+        "C4": false,
+        "C5": false,
+        "C6": false,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": false
+      },
+      "trials": [
+        {
+          "repetition": 0,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.034518292000000006,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 0,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03525254099999997,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 0,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.035343374999999844,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 1,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.03513687500000007,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 1,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.034870458999999965,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 1,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.035561459000000184,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "direct",
+          "validation_seconds_including_evidence": 0.035390709000000076,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        {
+          "repetition": 2,
+          "method": "full",
+          "validation_seconds_including_evidence": 0.034966834,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "not_required"
+        },
+        {
+          "repetition": 2,
+          "method": "ppg",
+          "validation_seconds_including_evidence": 0.035103874999999896,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        }
+      ],
+      "median_validation_seconds": {
+        "full": 0.034966834,
+        "ppg": 0.03513687500000007,
+        "direct": 0.035343374999999844
+      },
+      "median_end_to_end_seconds": {
+        "full": 0.03524970899999991,
+        "ppg": 0.03541974999999997,
+        "direct": 0.03562624999999975
+      },
+      "no_missed_false_predicate": true
+    }
+  },
+  "explicit_relabel_transport": {
+    "evidence_and_transport_seconds": 0.024842458000000178,
+    "reference_fields_transported": [
+      "C4",
+      "C5",
+      "C6",
+      "C10"
+    ],
+    "rechecks": 0,
+    "independent_full_check_passed": true
+  },
+  "PPG_specific_advantage": false,
+  "limits": [
+    "Authored synthetic data, not a real deployment or the closed protocol series",
+    "Python and its evidence validators are not formally verified or extracted from Lean",
+    "Native PPG/Mathlib dependency caches reused for standalone proof compilation; proof cost reported separately",
+    "Exact runtime evidence validation is included in both selective methods; it can outweigh saved predicate work",
+    "Conservative recheck policy is not a minimal semantic hazard"
+  ]
+}
