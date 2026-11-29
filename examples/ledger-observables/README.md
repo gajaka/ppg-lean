@@ -17,7 +17,14 @@ overwrite an existing output. Choose a fresh output path for each review run.
 It includes exact output-evidence validation in selective timing and full
 independent checking of every actual transformed output.
 
-The successful local Lean replay used the matching, byte-checked dependency
+To check the proof from a checkout with the repository's Lean toolchain and
+the PPG/Mathlib dependencies already built:
+
+```sh
+lake env lean examples/ledger-observables/LedgerObservables.lean
+```
+
+The recorded local Lean replay used the matching, byte-checked dependency
 cache in the retained migration worktree:
 
 ```sh
@@ -33,3 +40,8 @@ The Python implementation is not formally verified or extracted from Lean.
 The direct semantic baseline has identical evidence and produces identical
 scope; differences between its three-trial timings and PPG are not a claim
 of PPG-specific advantage.
+
+The [publication record](../../artifacts/ledger-observables-20261129/PUBLICATION.md)
+maps the original local research commits in the frozen receipts to their
+published counterparts. Recorded benchmark outputs and source hashes remain
+unchanged.
