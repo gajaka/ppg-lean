@@ -1068,13 +1068,16 @@ encoded infinite-model family. For concrete infinite systems, open work includes
 constructing repair witnesses or refutations and identifying classes with
 computable decisions and work bounds.
 
-## Authored ledger observable example
+## Rechecking transaction data after changes
 
-The [ledger example](examples/ledger-observables/README.md) instantiates the
-observable and semantic-hazard interfaces on twelve certificates and six
-transaction-list transformations. Lean proves every omitted check sound;
-the controlled 100,000-record run gives 48 versus 10 checks for the first
-four edits, with the same scope as equally informed direct semantic transfer.
+Sorting transactions changes their order, but their total value stays the
+same. The [transaction example](examples/ledger-observables/README.md) shows
+which checks need to run again after a change and which previous results
+can safely be kept. Lean proves the rules used to skip checks.
+
+The full example has twelve checks, six kinds of change and 100,000 test
+records. For the first four changes, it repeats 10 checks instead of 48.
+A direct approach given the same preservation proofs skips the same checks.
 See the [measurements, trust boundary and limitations](artifacts/ledger-observables/RESULT.md).
 This standalone study does not change the canonical library audit inventory
 or the results of the earlier closed protocol studies.

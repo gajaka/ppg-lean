@@ -1,9 +1,32 @@
-# Ledger observable example
+# Rechecking transaction data after changes
 
-Twelve certificates, six data transformations, checked Lean preservation and
-an executable 100,000-record comparison. The fixed-reference scope for E1–E4
-is 48 footprint checks versus 10 PPG/direct-semantic checks. Account-reference
-transport is a separate mode. See the [result and limitations](../../artifacts/ledger-observables/RESULT.md).
+Sorting transactions changes their order, but their total value stays the
+same. This example shows which checks need to run again after a change and
+which previous results can safely be kept. The rules for skipping checks
+are proved in Lean.
+
+Consider three transactions, with amounts in cents:
+
+| Position | Original order | Sorted by amount |
+| --- | --- | --- |
+| 1 | Ana: +100 at 09:00 | Marko: +20 at 10:00 |
+| 2 | Marko: +20 at 10:00 | Ana: +50 at 11:00 |
+| 3 | Ana: +50 at 11:00 | Ana: +100 at 09:00 |
+
+Before sorting, we checked that the total is 170 cents, there are three
+transactions, and the account totals are 150 for Ana and 20 for Marko.
+Sorting keeps exactly the same records, so those results can be kept.
+
+Two other results need to be checked again: the transactions are no longer
+in time order, and the first transaction has changed. The example uses
+proved rules about what each change keeps unchanged to make this decision.
+
+The full example has twelve checks, six kinds of change, and a test with
+100,000 transactions. For the first four changes, it repeats 10 checks
+instead of 48. A direct approach given the same preservation proofs can
+skip the same checks. Renaming account references is handled separately
+from keeping the original results unchanged. See the
+[results and limitations](../../artifacts/ledger-observables/RESULT.md).
 
 From the repository root, using Python 3.9 or newer and no extra dependencies:
 
