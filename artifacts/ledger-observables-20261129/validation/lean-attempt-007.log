@@ -1,0 +1,21 @@
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:351:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Finset.toList', which is 'noncomputable'
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:355:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'exportSelection', which is 'noncomputable'
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:356:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'exportSelection', which is 'noncomputable'
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:357:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'exportSelection', which is 'noncomputable'
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:358:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'exportSelection', which is 'noncomputable'
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:359:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'exportSelection', which is 'noncomputable'
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:360:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'exportSelection', which is 'noncomputable'
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_amount_sort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_account_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_shard_rejoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_rename_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.state_scope_covered' depends on axioms: [propext, Classical.choice, Quot.sound]

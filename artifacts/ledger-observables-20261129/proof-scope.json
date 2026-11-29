@@ -1,0 +1,145 @@
+{
+  "schema": "ppg-ledger-checked-scope-export-v1",
+  "source": "examples/ledger-observables/LedgerObservables.lean",
+  "source_sha256": "b631cb37e4a0f9cf61154a2536f76b5f3cd52c39ddd57978c3eed9af1f43ed71",
+  "selected": {
+    "E1": [
+      "C9",
+      "C10"
+    ],
+    "E2": [
+      "C9",
+      "C10"
+    ],
+    "E3": [
+      "C9",
+      "C10"
+    ],
+    "E4": [
+      "C4",
+      "C5",
+      "C6",
+      "C10"
+    ],
+    "E5": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12"
+    ],
+    "E6": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12"
+    ]
+  },
+  "origin": "Fresh Lean compilation/evaluation; exportScope_exact relates exported membership to the proved selected finset",
+  "logical_roots": [
+    "LedgerObservables.transfer_via_PPG",
+    "LedgerObservables.perm_transfer",
+    "LedgerObservables.balance_rename",
+    "LedgerObservables.rename_all_transport",
+    "LedgerObservables.shardJoin_perm",
+    "LedgerObservables.reuse_sound",
+    "LedgerObservables.selected_covers_semantic_hazard",
+    "LedgerObservables.footprint_is_all",
+    "LedgerObservables.selection_counts",
+    "LedgerObservables.fixed_amount_sort",
+    "LedgerObservables.fixed_account_group",
+    "LedgerObservables.fixed_shard_rejoin",
+    "LedgerObservables.fixed_rename_views",
+    "LedgerObservables.state_scope_covered",
+    "LedgerObservables.exportScope_exact"
+  ],
+  "axioms": {
+    "LedgerObservables.transfer_via_PPG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.perm_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.balance_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "LedgerObservables.rename_all_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.shardJoin_perm": [
+      "propext"
+    ],
+    "LedgerObservables.reuse_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.selected_covers_semantic_hazard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.footprint_is_all": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.selection_counts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.fixed_amount_sort": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.fixed_account_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.fixed_shard_rejoin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.fixed_rename_views": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.state_scope_covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LedgerObservables.exportScope_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

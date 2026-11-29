@@ -1,0 +1,242 @@
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:341:61: error: unsolved goals
+case c1
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c1 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c2
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c2 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c3
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c3 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c4
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c4 ∉
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c5
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c5 ∉
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c6
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c6 ∉
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c7
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c7 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c8
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c8 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c9
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c9 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c10
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c10 ∉
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c11
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c11 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+
+case c12
+e : ℤ ≃ ℤ
+t : Tx
+⊢ Cert.c12 ∈
+    {c |
+      (match c with
+        | Cert.c8 => true
+        | c =>
+          match c with
+          | Cert.c1 => true
+          | Cert.c2 => true
+          | Cert.c3 => true
+          | Cert.c7 => true
+          | Cert.c9 => true
+          | Cert.c11 => true
+          | Cert.c12 => true
+          | x => false) =
+        true}
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_amount_sort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_account_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_shard_rejoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.fixed_rename_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.state_scope_covered' depends on axioms: [propext, Classical.choice, Quot.sound]

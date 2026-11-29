@@ -1,0 +1,228 @@
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.183 ∈ List.map Tx.account xs ↔ ?m.183 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.175 ↔ a ∈ ?m.176
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ {a | ∃ a_1 ∈ xs, a_1.account = a} ↔ a ∈ {a | ∃ a_1 ∈ ys, a_1.account = a}
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:135:30: error: Type mismatch
+  List.Perm.mem_iff (List.Perm.map Tx.account h)
+has type
+  ?m.186 ∈ List.map Tx.account xs ↔ ?m.186 ∈ List.map Tx.account ys
+but is expected to have type
+  a ∈ ?m.178 ↔ a ∈ ?m.179
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:131:56: warning: This simp argument is unused:
+  Multiset.coe_eq_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [orderFree, dependency, observe]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:149:88: error: unsolved goals
+case c1
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ ↑(List.map (fun x => x.amount) xs) = ↑(List.map Tx.amount xs)
+
+case c2
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ List.length xs = List.length xs
+
+case c3
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ ↑(List.map (fun x => x.amount) xs) = ↑(List.map Tx.amount xs)
+
+case c7
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ ↑(List.map (fun x => x.id) xs) = ↑(List.map Tx.id xs)
+
+case c9
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ List.map (fun x => x.time) xs = List.map Tx.time xs
+
+case c11
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ ↑(List.map (fun x => x.amount) xs) = ↑(List.map Tx.amount xs)
+
+case c12
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ ↑(List.map (fun x => x.amount) xs) = ↑(List.map Tx.amount xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:161:4: error(lean.unknownIdentifier): Unknown constant `Multiset.count_map_of_injective`
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:159:86: error: unsolved goals
+e : ℤ ≃ ℤ
+xs : Ledger
+a : ℤ
+⊢ List.count (e a) (List.map (fun x => e x.account) xs) = List.count a (List.map Tx.account xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:161:37: warning: This simp argument is unused:
+  e.injective
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [observe, rename, renameTx, List.map_map, Function.comp_def, Multiset.count_map_of_injective]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:165:2: error: No applicable extensionality theorem found for type
+  ViewType View.active
+
+Note: Extensionality theorems can be registered by marking them with the `[ext]` attribute
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:169:75: error: unsolved goals
+e : ℤ ≃ ℤ
+xs : Ledger
+⊢ Option.map (renameTx e) (List.head? xs) = Option.map (renameTx e) (List.head? xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:245:4: error: Inconsistent number of patterns in match alternatives: This alternative contains 2 patterns:
+  .relabel _, .c8
+but a preceding alternative contains 1:
+  .relabel _, .c8
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:250:49: error: Application type mismatch: The argument
+  reuse e
+has type
+  Cert → Bool
+but is expected to have type
+  Cert → Prop
+in the application
+  @Finset.filter Cert (reuse e)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:257:29: error: Application type mismatch: The argument
+  hc
+has type
+  reuse Edit.amountSort c = true
+but is expected to have type
+  orderFree c = true
+in the application
+  @perm_transfer r c hc
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:259:29: error: Application type mismatch: The argument
+  hc
+has type
+  reuse Edit.accountGroup c = true
+but is expected to have type
+  orderFree c = true
+in the application
+  @perm_transfer r c hc
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:261:29: error: Application type mismatch: The argument
+  hc
+has type
+  reuse Edit.shardRejoin c = true
+but is expected to have type
+  orderFree c = true
+in the application
+  @perm_transfer r c hc
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:265:40: error: unsolved goals
+case c4
+r : References
+xs : Ledger
+e : ℤ ≃ ℤ
+h : sat r Cert.c4 xs
+hc : sorry (Edit.relabel e) Cert.c4 = true
+⊢ False
+
+case c5
+r : References
+xs : Ledger
+e : ℤ ≃ ℤ
+h : sat r Cert.c5 xs
+hc : sorry (Edit.relabel e) Cert.c5 = true
+⊢ False
+
+case c6
+r : References
+xs : Ledger
+e : ℤ ≃ ℤ
+h : sat r Cert.c6 xs
+hc : sorry (Edit.relabel e) Cert.c6 = true
+⊢ False
+
+case c10
+r : References
+xs : Ledger
+e : ℤ ≃ ℤ
+h : sat r Cert.c10 xs
+hc : sorry (Edit.relabel e) Cert.c10 = true
+⊢ False
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:267:16: error: unsolved goals
+case deduplicate
+r : References
+c : Cert
+xs : Ledger
+h : sat r c xs
+hc : sorry Edit.deduplicate c = true
+⊢ sat r c (run Edit.deduplicate xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:268:13: error: unsolved goals
+case append
+r : References
+c : Cert
+xs : Ledger
+h : sat r c xs
+t✝ : Tx
+hc : sorry (Edit.append t✝) c = true
+⊢ sat r c (run (Edit.append t✝) xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:265:65: warning: declaration uses `sorry`
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:276:48: error: Application type mismatch: The argument
+  hc
+has type
+  c ∈ safe e
+but is expected to have type
+  true ∈ Finset.filter (Eq (reuse e c)) ?m.36
+in the application
+  Finset.mem_filter.mp hc
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:294:2: error: Expected type must not contain free variables
+  (selected Edit.amountSort).card = 2 ∧
+    (selected Edit.accountGroup).card = 2 ∧
+      (selected Edit.shardRejoin).card = 2 ∧
+        (selected (Edit.relabel e)).card = 4 ∧
+          (selected Edit.deduplicate).card = 12 ∧ (selected (Edit.append t)).card = 12
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

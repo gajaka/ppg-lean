@@ -1,0 +1,28 @@
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:163:2: error: 'change' tactic failed, pattern
+  List.count (e a) (List.map Tx.account (List.map (renameTx e) xs)) = List.count a (List.map Tx.account xs)
+is not definitionally equal to target
+  Multiset.count (e a) (observe View.accounts (rename e xs)) = Multiset.count a (observe View.accounts xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:170:63: error: unsolved goals
+e : ℤ ≃ ℤ
+xs : Ledger
+a : ℤ
+⊢ (∃ a_1 ∈ xs, e a_1.account = a) ↔ ∃ a_1 ∈ xs, a_1.account = e.symm a
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:304:2: error: failed to synthesize
+  Decidable
+    (∀ (e : ℤ ≃ ℤ) (t : Tx),
+      (selected Edit.amountSort).card = 2 ∧
+        (selected Edit.accountGroup).card = 2 ∧
+          (selected Edit.shardRejoin).card = 2 ∧
+            (selected (Edit.relabel e)).card = 4 ∧
+              (selected Edit.deduplicate).card = 12 ∧ (selected (Edit.append t)).card = 12)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

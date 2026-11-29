@@ -1,0 +1,26 @@
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:165:2: error: 'change' tactic failed, pattern
+  List.count (e a) (List.map (⇑e) (List.map Tx.account xs)) = ?m.25
+is not definitionally equal to target
+  List.count (e a) (List.map (Tx.account ∘ renameTx e) xs) = List.count a (List.map Tx.account xs)
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:173:6: warning: `Equiv.apply_eq_iff_eq_symm_apply` has been deprecated: Use `Equiv.eq_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u_1} {β : Sort u_2} (e : α ≃ β) {x : β} {y : α}, y = e.symm x ↔ e y = x
+instead of
+  ∀ {α : Sort u} {β : Sort v} {x : α} {y : β} (f : α ≃ β), f x = y ↔ x = f.symm y
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:306:12: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  DecidablePred fun c =>
+    match c with
+    | Cert.c8 => true = true
+    | x => renameFixed c = true
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

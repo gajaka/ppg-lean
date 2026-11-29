@@ -1,0 +1,28 @@
+/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean:304:2: error: Expected type must not contain free variables
+  (core \ {c ∈ core | orderFree c = true}).card = 2 ∧
+    (core \ {c ∈ core | orderFree c = true}).card = 2 ∧
+      (core \ {c ∈ core | orderFree c = true}).card = 2 ∧
+        (core \
+                {c ∈ core |
+                  (match Edit.relabel e, c with
+                    | Edit.amountSort, c => orderFree c
+                    | Edit.accountGroup, c => orderFree c
+                    | Edit.shardRejoin, c => orderFree c
+                    | Edit.relabel e, Cert.c8 => true
+                    | Edit.relabel e, c => renameFixed c
+                    | Edit.deduplicate, x => false
+                    | Edit.append t, x => false) =
+                    true}).card =
+            4 ∧
+          (core \ {c ∈ core | false = true}).card = 12 ∧ (core \ {c ∈ core | false = true}).card = 12
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'LedgerObservables.transfer_via_PPG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.perm_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.balance_rename' depends on axioms: [propext, Quot.sound]
+'LedgerObservables.rename_all_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.shardJoin_perm' depends on axioms: [propext]
+'LedgerObservables.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selected_covers_semantic_hazard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.footprint_is_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LedgerObservables.selection_counts' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

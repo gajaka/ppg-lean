@@ -1,0 +1,26 @@
+{
+  "status": "PASSED_FRESH_STUDY_PROOF",
+  "checked_at_utc": "2026-11-29T19:37:10.699536+00:00",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "/Users/gajaka/projects/ppg-lean/examples/ledger-observables/LedgerObservables.lean"
+  ],
+  "cwd": "/Users/gajaka/projects/ppg-lean-v4.37.0-rc1",
+  "exit_code": 0,
+  "wall_seconds": 2.1438889999999997,
+  "source_sha256": "b631cb37e4a0f9cf61154a2536f76b5f3cd52c39ddd57978c3eed9af1f43ed71",
+  "dependency_source_hashes": {
+    "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+    "lake-manifest.json": "85105f37b991f506f2eef46b25f6ef4d806ee414e2fd18b5e885f5bdce5c9534",
+    "PPGraph/Repair/ObservableAlgebra.lean": "77f2ebc744aae40795d70d1bcba1fa1c5115bce05beece79a7bd74e77e94bc4d",
+    "PPGraph/Repair/SemanticHazards.lean": "fa733dc0bfab7297e55fa01d962592af2b46b2a3ec0fbdf3a5db78641adc7c00",
+    "PPGraph/Repair/Hazards.lean": "ec25c26e461f3f631bf24adab310d19d321863a1196a42370ce1fcf0a0741607"
+  },
+  "cache_imports": "Matching Lean 4.37.0-rc1 migration worktree PPG/Mathlib dependencies; source and lock files byte-identical. No full fresh library build or new independent-kernel replay.",
+  "standalone_proof_outside_canonical_module_inventory": true,
+  "audit_roots": 15,
+  "only_standard_axioms": true,
+  "stdout_sha256": "3a5f914fadffdf3450e9a59dafb766d5f65f5d39a115dc6953076ccba29d9d73"
+}
