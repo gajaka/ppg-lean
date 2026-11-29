@@ -1,0 +1,10 @@
+POSTING BATCH: rows=128; accounts=8; denomination=SINGLE; units=integer
+Initial certificates: 12/12; independent JSON verification: MATCH
+partition_rewrite           rows=      128  reuse=10; recheck=2       changed=C9  JSON=MATCH
+schema_roundtrip            rows=      128  reuse=12; recheck=0       changed=none  JSON=MATCH
+compensating_update         rows=      128  reuse=8; recheck=4        changed=C12  JSON=MATCH
+late_append                 rows=      129  reuse=0; recheck=12       changed=C1,C11,C12,C2,C4,C5,C9  JSON=MATCH
+duplicate_delivery          rows=      129  reuse=0; recheck=12       changed=C1,C11,C12,C2,C4,C5,C7,C9  JSON=MATCH
+cross_account_offset        rows=      128  REJECTED                  changed=C12,C4  JSON=MATCH
+lost_partition              rows=      120  REJECTED                  changed=C1,C10,C11,C12,C2,C4,C5,C9  JSON=MATCH
+Result: all seven expected controls passed; PPG/direct scopes agree.

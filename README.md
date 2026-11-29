@@ -1078,16 +1078,18 @@ updates, late postings, duplicate replay and corrupted outputs.
 A compensating update changes two amounts on the same account while preserving
 their total and every final account balance. The records are no longer a
 permutation. Lean proves which existing certificates survive that update;
-an independent SQLite implementation recomputes all twelve checks on every
-candidate output. An offsetting change across different accounts must be
-rejected even when the grand total is unchanged.
+a separate verifier reads the actual JSONL output and reference JSON, then
+recomputes all twelve checks in a fresh process. An offsetting change across
+different accounts must be rejected even when the grand total is unchanged.
 
 In the executed batch, transaction IDs `1` and `4097` on account `4095` change
 from `48371, 66387` to `49371, 65387` minor units. The net account change is
 zero. Eight certificates are retained; the histogram is rechecked and its
 change is reported. The wrong-account control is rejected by the evidence
-guard, and the independent SQL check detects the changed account balances.
-See the [executed result](artifacts/batch-revalidation/RESULT.md).
+guard, and the independent JSON verification detects the changed account balances.
+The records, original reference values and per-candidate verification results
+use JSON/JSONL throughout; no database is required.
+See the [executed JSON result](artifacts/batch-revalidation/JSON_RESULT.md).
 
 ```sh
 python3 examples/ledger-observables/batch_demo.py --output /tmp/posting-batch-review.json

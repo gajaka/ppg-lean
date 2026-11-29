@@ -1,0 +1,572 @@
+{
+  "schema": "ppg-posting-batch-scenario-v2",
+  "status": "PASSED_ALL_EXPECTED_CONTROLS",
+  "authored_synthetic_data": true,
+  "rows": 1000000,
+  "accounts": 4096,
+  "denomination": "SINGLE",
+  "amount_unit": "integer_minor_units",
+  "source_sha256": "67d95d0476c34916dd7bf73d7d31c3787e27b0dad4215ed1b5d1fbc19b68dc78",
+  "python": "3.9.6",
+  "commit": "0b4e931effbf30386cbd7ce0c874f3c5f6e43743",
+  "input_sha256": {
+    "tools/batch_revalidation.py": "b6a92c642f094c4afe1c0debab29e07af8e7f1f30fabdc10ebf622213a89a6c9",
+    "tools/run_batch_revalidation.py": "3ffa6b03f263ddb03a6f9e8862daa7fc4ea644b5089f93fe4bb576b3335e565e",
+    "tools/verify_posting_json.py": "bdee9905872b5e12fdd27a9bd2e6da3b4addc24c01ff10a982280de8951b8974",
+    "tools/ledger_observables.py": "d045e6ffea06e9040143d914ed78772a00be9d7f30d739e75d01d889b8fb22fd",
+    "tests/test_batch_revalidation.py": "ee319dd91bb8403625824335c45f8b2bd80966ee8638ace9b964a16319d214ef",
+    "examples/ledger-observables/CompensatingUpdate.lean": "e4ac7ebdf48a5848cd15b9272dd32d59404eb8bc7981c1995c368ba29fc50703",
+    "artifacts/batch-revalidation/proof.json": "cc6d4213663bd517c4ada6a5b9a95ce1fcc040814b86169ddb0eeac6e7e07a36"
+  },
+  "initial_setup_seconds": 2.2495443340000003,
+  "initial_json_verification": {
+    "report": "initial.verification.json",
+    "report_sha256": "c717905aafbe90069ca0ee7fccf0f2f9b419ae719e49a3b2e509e7a77a543a82",
+    "input_sha256": "8dda4d877ba74839acea24daed532134fba0d42b3d3c80555d9ac23a91c3d643",
+    "input_bytes": 97511047,
+    "record_count": 1000000,
+    "snapshot_retained": false,
+    "snapshot": null,
+    "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+    "serialization_seconds": 2.74917875,
+    "verification_seconds": 4.4642575
+  },
+  "json_artifact_directory": "run-002-json",
+  "references_sha256": "ac959d17bbb16f3e616174f5d5af9c5f5ddaa80f63cf741ac6b0ee5c429dfad2",
+  "case_execution_seconds": 71.89483775000001,
+  "compensating_update": {
+    "account_id": 4095,
+    "transaction_ids": [
+      1,
+      4097
+    ],
+    "amounts_before": [
+      48371,
+      66387
+    ],
+    "amounts_after": [
+      49371,
+      65387
+    ],
+    "record_contents_changed": true,
+    "total_and_account_balances_preserved": true
+  },
+  "cases": {
+    "partition_rewrite": {
+      "rows_after": 1000000,
+      "transformation_seconds": 0.9310608330000001,
+      "json_verification": {
+        "report": "partition_rewrite.verification.json",
+        "report_sha256": "27a2026bbddf08f8a27f7341b17c161653f47a83f73e936c51e75e296c0d9134",
+        "input_sha256": "49de7ffaf4de99d9a079ce85f934f62a2ac2eab99621b9b0e8da92c0e46beeb7",
+        "input_bytes": 97511047,
+        "record_count": 1000000,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 3.048566667000001,
+        "verification_seconds": 4.6622745420000005
+      },
+      "full_python_seconds": 1.6635165,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "changed_claims": [
+        "C9"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7903638750000006,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7397472080000007,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        }
+      }
+    },
+    "schema_roundtrip": {
+      "rows_after": 1000000,
+      "transformation_seconds": 1.1050255,
+      "json_verification": {
+        "report": "schema_roundtrip.verification.json",
+        "report_sha256": "c717905aafbe90069ca0ee7fccf0f2f9b419ae719e49a3b2e509e7a77a543a82",
+        "input_sha256": "8dda4d877ba74839acea24daed532134fba0d42b3d3c80555d9ac23a91c3d643",
+        "input_bytes": 97511047,
+        "record_count": 1000000,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 2.7229429589999974,
+        "verification_seconds": 4.4774463749999995
+      },
+      "full_python_seconds": 0.7761429590000013,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "changed_claims": [],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.3576934999999999,
+          "checked": [],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "evidence": "exact_canonical_projection_equality"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.3584924170000008,
+          "checked": [],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "evidence": "exact_canonical_projection_equality"
+        }
+      }
+    },
+    "compensating_update": {
+      "rows_after": 1000000,
+      "transformation_seconds": 0.011746082999998464,
+      "json_verification": {
+        "report": "compensating_update.verification.json",
+        "report_sha256": "ce4ec12ec4e8dfe362d2aec404542cb8dd1631a583d21d972fbabf1823a950a7",
+        "input_sha256": "c22b0d9b8af67db933ed74b85a0b69b69f65ceab7ada4a0bb0d79f11add7d3be",
+        "input_bytes": 97511047,
+        "record_count": 1000000,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 2.7421711669999986,
+        "verification_seconds": 4.9179745
+      },
+      "full_python_seconds": 0.7687640410000043,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": false
+      },
+      "changed_claims": [
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.6329533340000069,
+          "checked": [
+            "C3",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9"
+          ],
+          "evidence": "same_account_exact_two_posting_update"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7822510829999985,
+          "checked": [
+            "C3",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9"
+          ],
+          "evidence": "same_account_exact_two_posting_update"
+        }
+      }
+    },
+    "late_append": {
+      "rows_after": 1000001,
+      "transformation_seconds": 0.00425375000000372,
+      "json_verification": {
+        "report": "late_append.verification.json",
+        "report_sha256": "94af5bd48cebaf7c5505163d18dca4a12fd2b0c6f5e8d89d64a90d43ddbb6442",
+        "input_sha256": "7050123df4c41b4d52f853fbc3899670ede482e3de3155bd4de26b2d37ee22b1",
+        "input_bytes": 97511142,
+        "record_count": 1000001,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 2.7912644170000007,
+        "verification_seconds": 4.704655791
+      },
+      "full_python_seconds": 0.7672999999999988,
+      "oracle_flags": {
+        "C1": false,
+        "C2": false,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": false,
+        "C12": false
+      },
+      "changed_claims": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C9",
+        "C11",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7597702919999989,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7560939169999941,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        }
+      }
+    },
+    "duplicate_delivery": {
+      "rows_after": 1000001,
+      "transformation_seconds": 0.0041005420000033155,
+      "json_verification": {
+        "report": "duplicate_delivery.verification.json",
+        "report_sha256": "524291af96757c3f94849aace12e008f4a68eb535a6fe8d407d33e5c1242bd60",
+        "input_sha256": "1389cbedc1a45b9fc6aa7486f7d7bdd1dd630920c819da5c71b13895a4e919d4",
+        "input_bytes": 97511140,
+        "record_count": 1000001,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 2.754526708,
+        "verification_seconds": 4.900667249999998
+      },
+      "full_python_seconds": 0.7848142090000039,
+      "oracle_flags": {
+        "C1": false,
+        "C2": false,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": true,
+        "C7": false,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": false,
+        "C12": false
+      },
+      "changed_claims": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C7",
+        "C9",
+        "C11",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7626706249999984,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7608103750000055,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        }
+      }
+    },
+    "cross_account_offset": {
+      "rows_after": 1000000,
+      "transformation_seconds": 0.011926167000005705,
+      "json_verification": {
+        "report": "cross_account_offset.verification.json",
+        "report_sha256": "0e835ae56196601a92364e903e84c3dda7311193df54180c96433594908dd3c8",
+        "input_sha256": "f8863169e9eed1c2993484ca84782451fc1b5d671bf97aed9fc2a043e89a3caa",
+        "input_bytes": 97511047,
+        "record_count": 1000000,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 2.7977801249999956,
+        "verification_seconds": 4.668429666999998
+      },
+      "full_python_seconds": 0.7845649169999973,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": false,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": false
+      },
+      "changed_claims": [
+        "C4",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Offsetting amounts on different accounts do not preserve account balances",
+          "seconds": 0.3600998330000067,
+          "checked": null,
+          "reused": []
+        },
+        "direct": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Offsetting amounts on different accounts do not preserve account balances",
+          "seconds": 0.3611842079999974,
+          "checked": null,
+          "reused": []
+        }
+      }
+    },
+    "lost_partition": {
+      "rows_after": 937500,
+      "transformation_seconds": 0.9559133749999944,
+      "json_verification": {
+        "report": "lost_partition.verification.json",
+        "report_sha256": "851ae4066daaea5a0be8245715674fd759eca88e689be7c04ca7f6a2da2be1fd",
+        "input_sha256": "4f33c716e34b9b58d1d70fcd075db0a0e6d727acdfbcff91b87c1c2006310070",
+        "input_bytes": 91417020,
+        "record_count": 937500,
+        "snapshot_retained": false,
+        "snapshot": null,
+        "process_isolation": "fresh Python -I process; no PPG/evaluator imports",
+        "serialization_seconds": 2.943628708999995,
+        "verification_seconds": 4.556315207999987
+      },
+      "full_python_seconds": 1.590235750000005,
+      "oracle_flags": {
+        "C1": false,
+        "C2": false,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": false,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": false,
+        "C11": false,
+        "C12": false
+      },
+      "changed_claims": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C6",
+        "C9",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Actual output is not an exact-record permutation",
+          "seconds": 0.7098856669999947,
+          "checked": null,
+          "reused": []
+        },
+        "direct": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Actual output is not an exact-record permutation",
+          "seconds": 0.697507250000001,
+          "checked": null,
+          "reused": []
+        }
+      }
+    }
+  },
+  "PPG_equals_equal_information_direct_scope": true,
+  "PPG_exclusive_advantage": false,
+  "performance_benchmark": false,
+  "limits": [
+    "Synthetic, not customer/production data",
+    "Single denomination only",
+    "Final balances, not running balances or accounting/regulatory validity",
+    "Python/JSON/storage adapters not formally verified or extracted from Lean",
+    "Strict exact-integer JSON; no floating-point or database arithmetic",
+    "Large JSONL snapshots temporary unless --keep-snapshots is set",
+    "Times are diagnostic; one run does not establish performance superiority"
+  ]
+}

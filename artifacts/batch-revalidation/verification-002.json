@@ -1,0 +1,26 @@
+{
+  "status": "PASSED",
+  "run": "run-002.json",
+  "case_count": 7,
+  "independent_json_processes": 8,
+  "json_records_verified": 7937502,
+  "predicates_per_snapshot": 12,
+  "post_change_predicates_evaluated": 84,
+  "historical_case_flags_unchanged": true,
+  "input_and_report_hashes_verified": true,
+  "all_observations_recompared_with_reference_json": true,
+  "omitted_false_claims": 0,
+  "standalone_verifier_imports": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "json",
+    "pathlib"
+  ],
+  "database_dependency": false,
+  "test_count": 29,
+  "PPG_equals_equal_information_direct_scope": true,
+  "prior_proofs_and_frozen_results_unchanged": true,
+  "new_Lean_compilation": false,
+  "performance_claim": false
+}

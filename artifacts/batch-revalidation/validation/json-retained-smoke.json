@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "source_run_commit": "79dbfa635724f0bea898130b3e96094a7d33469f",
+  "rows": 128,
+  "accounts": 8,
+  "retained_snapshots_verified": 8,
+  "file_hashes_match": true,
+  "purpose": "Retained JSONL files and path receipts, separate from the million-record result"
+}
