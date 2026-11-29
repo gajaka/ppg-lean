@@ -1075,6 +1075,20 @@ same. The [transaction example](examples/ledger-observables/README.md) shows
 which checks need to run again after a change and which previous results
 can safely be kept. Lean proves the rules used to skip checks.
 
+Here is a small example, with amounts in cents:
+
+```text
+Before sorting: Ana +100 (09:00), Marko +20 (10:00), Ana +50 (11:00)
+After sorting:  Marko +20 (10:00), Ana +50 (11:00), Ana +100 (09:00)
+
+Total: 170 -> 170                 Keep the previous result.
+Account totals: Ana=150, Marko=20  Keep the previous result.
+Time order and first transaction  Check again: both have changed.
+```
+
+Run it with `python3 examples/ledger-observables/demo.py` to see the actual
+records, the retained results and the two checks repeated after sorting.
+
 The full example has twelve checks, six kinds of change and 100,000 test
 records. For the first four changes, it repeats 10 checks instead of 48.
 A direct approach given the same preservation proofs skips the same checks.
