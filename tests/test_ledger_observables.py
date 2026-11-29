@@ -34,7 +34,7 @@ class LedgerObservableTests(unittest.TestCase):
 
     def test_python_scopes_match_checked_lean_export(self):
         root = Path(__file__).resolve().parents[1]
-        proof = json.loads((root / "artifacts/ledger-observables-20261129/proof-scope.json").read_text())
+        proof = json.loads((root / "artifacts/ledger-observables/proof-scope.json").read_text())
         for edit, scope in proof["selected"].items():
             self.assertEqual(list(selective_check(self.origin, edit, self.output(edit)).checked), scope)
 

@@ -3,7 +3,7 @@
 Twelve certificates, six data transformations, checked Lean preservation and
 an executable 100,000-record comparison. The fixed-reference scope for E1–E4
 is 48 footprint checks versus 10 PPG/direct-semantic checks. Account-reference
-transport is a separate mode. See the [result and limitations](../../artifacts/ledger-observables-20261129/RESULT.md).
+transport is a separate mode. See the [result and limitations](../../artifacts/ledger-observables/RESULT.md).
 
 From the repository root, using Python 3.9 or newer and no extra dependencies:
 
@@ -41,7 +41,11 @@ The direct semantic baseline has identical evidence and produces identical
 scope; differences between its three-trial timings and PPG are not a claim
 of PPG-specific advantage.
 
-The [publication record](../../artifacts/ledger-observables-20261129/PUBLICATION.md)
+The [publication record](../../artifacts/ledger-observables/PUBLICATION.md)
 maps the original local research commits in the frozen receipts to their
 published counterparts. Recorded benchmark outputs and source hashes remain
 unchanged.
+
+The result archive is now `artifacts/ledger-observables/`. Historical benchmark
+input keys retain the original dated path recorded when those runs occurred;
+the archived numerical results and proof receipts are unchanged.

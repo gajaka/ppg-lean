@@ -25,7 +25,7 @@ def run(output: Path):
     inputs = ("tools/ledger_observables.py", "tools/run_ledger_observables.py",
               "tests/test_ledger_observables.py",
               "examples/ledger-observables/LedgerObservables.lean",
-              "artifacts/ledger-observables-20261129/proof-scope.json")
+              "artifacts/ledger-observables/proof-scope.json")
     for rel in inputs:
         committed = subprocess.check_output(["git", "show", "HEAD:" + rel], cwd=ROOT)
         if committed != (ROOT / rel).read_bytes():
