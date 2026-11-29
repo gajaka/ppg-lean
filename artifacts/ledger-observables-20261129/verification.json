@@ -1,0 +1,27 @@
+{
+  "status": "PASSED_SOURCE_SCOPE_AND_RESULT_CONSISTENCY",
+  "checks": [
+    "Final benchmark model, runner, tests and checked Lean scope export match their recorded source hashes",
+    "All 54 measured validations have the expected scopes; every transferred predicate is true in the independently executed full check",
+    "Explicit reference transport is recorded separately from fixed-reference reuse and preserves all twelve actual predicates",
+    "Initial and final measurements use the same 100,000-record fixture; initial measurement is retained, not overwritten",
+    "Five concrete corrupt-output controls are rejected; duplicate/zero/reference-transport controls retain their actual truth values",
+    "Canonical PPG sources, toolchain, the closed protocol series and Paxos records remain unchanged",
+    "PPG and direct semantic scopes, transferred IDs and evidence kinds agree in all 18 paired trial comparisons"
+  ],
+  "fixture_records": 100000,
+  "full_vs_ppg_E1_E4": [
+    48,
+    10
+  ],
+  "full_vs_ppg_all_edits": [
+    72,
+    34
+  ],
+  "PPG_equals_direct_scope": true,
+  "independent_full_oracle_uses_same_predicate_implementation": "Yes; fresh evaluator on all outputs, consumes no selection. Semantic expected values and corrupt-output cases also tested explicitly. This is not an independently implemented second theorem checker.",
+  "Python_formally_verified": false,
+  "canonical_Lean_audit_changed": false,
+  "documented_final_measurement": "benchmark-002.json",
+  "notes": "Docs-only changes after the final guarded benchmark; no model or implementation changed after its passing checks."
+}

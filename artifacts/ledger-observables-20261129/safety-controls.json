@@ -1,0 +1,94 @@
+{
+  "duplicate_fixture": {
+    "initial_certificates": [
+      "C1",
+      "C10",
+      "C11",
+      "C12",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C8",
+      "C9"
+    ],
+    "initial_median_twice": 2,
+    "after_truth": {
+      "C1": false,
+      "C2": false,
+      "C3": true,
+      "C4": false,
+      "C5": false,
+      "C6": true,
+      "C7": true,
+      "C8": true,
+      "C9": true,
+      "C10": true,
+      "C11": false,
+      "C12": false
+    },
+    "after_median_twice": 10,
+    "initial_C7_is_not_a_certificate": true
+  },
+  "zero_duplicate_fixture": {
+    "after_truth": {
+      "C1": true,
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "C5": false,
+      "C6": true,
+      "C7": true,
+      "C8": true,
+      "C9": true,
+      "C10": true,
+      "C11": true,
+      "C12": false
+    },
+    "C1_and_C11_can_survive": true
+  },
+  "rename_fixed_vs_transported": {
+    "fixed_reference_truth": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": false,
+      "C5": false,
+      "C6": false,
+      "C7": true,
+      "C8": true,
+      "C9": true,
+      "C10": false,
+      "C11": true,
+      "C12": true
+    },
+    "transported_reference_truth": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true,
+      "C8": true,
+      "C9": true,
+      "C10": true,
+      "C11": true,
+      "C12": true
+    },
+    "fields_transported": [
+      "C4",
+      "C5",
+      "C6",
+      "C10"
+    ]
+  },
+  "rejected_corrupt_outputs": {
+    "lost_shard": "Actual output is not an exact-record permutation",
+    "duplicated_shard": "Actual output is not an exact-record permutation",
+    "changed_amount": "Actual output is not an exact-record permutation",
+    "nonbijective_account_collapse": "Actual output is not the registered pointwise bijection",
+    "floating_point_amount": "Every record must be Tx with four exact integer fields"
+  }
+}

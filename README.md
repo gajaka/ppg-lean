@@ -1068,6 +1068,17 @@ encoded infinite-model family. For concrete infinite systems, open work includes
 constructing repair witnesses or refutations and identifying classes with
 computable decisions and work bounds.
 
+## Authored ledger observable example
+
+The [ledger example](examples/ledger-observables/README.md) instantiates the
+observable and semantic-hazard interfaces on twelve certificates and six
+transaction-list transformations. Lean proves every omitted check sound;
+the controlled 100,000-record run gives 48 versus 10 checks for the first
+four edits, with the same scope as equally informed direct semantic transfer.
+See the [measurements, trust boundary and limitations](artifacts/ledger-observables-20261129/RESULT.md).
+This standalone study does not change the canonical library audit inventory
+or the results of the earlier closed protocol studies.
+
 ## Author
 
 Dragan Stosic, MSc
