@@ -1,0 +1,34 @@
+test_compensation_changes_contents_but_keeps_total_and_account_balances (tests.test_batch_revalidation.BatchTests) ... ok
+test_correction_cannot_change_another_field (tests.test_batch_revalidation.BatchTests) ... ok
+test_cross_account_net_zero_is_insufficient (tests.test_batch_revalidation.BatchTests) ... ok
+test_exact_json_integers_are_not_limited_to_64_bits (tests.test_batch_revalidation.BatchTests) ... ok
+test_json_rejects_duplicate_keys_unknown_fields_and_inexact_numbers (tests.test_batch_revalidation.BatchTests) ... ok
+test_json_verifier_matches_all_predicates_on_signed_empty_and_duplicate_data (tests.test_batch_revalidation.BatchTests) ... ok
+test_output_serialization_refuses_overwrite (tests.test_batch_revalidation.BatchTests) ... ok
+test_reference_schema_and_canonical_maps_are_enforced (tests.test_batch_revalidation.BatchTests) ... ok
+test_registered_candidates_and_independent_json (tests.test_batch_revalidation.BatchTests) ... ok
+test_schema_roundtrip_requires_every_business_field_and_order (tests.test_batch_revalidation.BatchTests) ... ok
+test_standalone_process_reads_actual_json_files_and_preserves_hashes (tests.test_batch_revalidation.BatchTests) ... ok
+test_amount_corruption_rejected_before_transfer (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_append_can_preserve_several_predicates (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_collapsing_account_map_rejected (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_dedup_keeps_last_occurrence_matching_lean_pwfilter (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_dropped_or_duplicated_shard_rejected (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_duplicate_fixture_changes_median_and_has_no_initial_id_certificate (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_eight_shards_keep_every_multiplicity (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_exhaustive_small_ledgers (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_explicit_reference_transport_is_not_fixed_reference_reuse (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_final_balance_does_not_assert_no_negative_prefix (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_fixed_reference_counts_and_direct_baseline (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_float_values_cannot_enter_integer_certificate_domain (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_negative_id_or_time_and_fractional_rename_are_rejected (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_python_scopes_match_checked_lean_export (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_random_signed_repeated_unsorted_ledgers (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_rename_changes_first_record_but_not_time_order (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_zero_account_balance_is_a_function_not_a_dictionary_key (tests.test_ledger_observables.LedgerObservableTests) ... ok
+test_zero_duplicate_can_preserve_total_and_median (tests.test_ledger_observables.LedgerObservableTests) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.270s
+
+OK

@@ -1,11 +1,13 @@
-"""Technical, synthetic posting-batch scenario with an independent SQL oracle.
+"""Technical, synthetic posting-batch scenario with an independent JSON-file verifier.
 
 No customer data. One denomination, integer minor units, numeric identifiers.
-Python/SQLite adapters are not extracted or formally verified Lean programs.
+Python/JSON adapters are not extracted or formally verified Lean programs.
 """
 from __future__ import annotations
 
-import sqlite3
+import hashlib
+import json
+from pathlib import Path
 from typing import NamedTuple
 
 from tools.ledger_observables import (
@@ -104,42 +106,36 @@ def check(origin: VerifiedLedger, name: str, after: Ledger, accounts: int,
                        tuple(c for c in CERTS if c in reused), evidence)
 
 
-def sql_check(xs: Ledger, refs: References) -> dict[str, bool]:
-    """Recompute every predicate in SQL, consuming no PPG mask or after-values."""
-    if sqlite3.sqlite_version_info < (3, 25, 0):
-        raise RuntimeError("The SQL oracle requires SQLite window-function support")
+ROW_FIELDS = ("transaction_id", "account_id", "amount_minor_units", "event_time")
+
+
+def posting_document(transaction: Tx):
+    return dict(zip(ROW_FIELDS, transaction))
+
+
+def write_snapshot(xs: Ledger, path: Path):
+    """Serialize actual rows, never selective flags or cached derived values."""
     validate_ledger(xs)
-    bound = 2**63 - 101
-    if any(abs(v) > bound for t in xs for v in t):
-        raise ValueError("Values exceed this SQL oracle's signed-64-bit domain")
-    if len(xs) * max((abs(t.amount) for t in xs), default=0) > bound:
-        raise ValueError("Intermediate SQL sums could overflow; oracle must not be used")
-    db = sqlite3.connect(":memory:")
-    try:
-        db.execute("PRAGMA temp_store=MEMORY")
-        db.execute("CREATE TABLE postings (ordinal INTEGER PRIMARY KEY, tx INTEGER, acct INTEGER, amount INTEGER, clock INTEGER)")
-        db.executemany("INSERT INTO postings VALUES (?,?,?,?,?)",
-                       ((i, t.id, t.account, t.amount, t.time) for i, t in enumerate(xs)))
-        n, total, maximum, unique = db.execute(
-            "SELECT COUNT(*), COALESCE(SUM(amount),0), MAX(amount), COUNT(DISTINCT tx) FROM postings").fetchone()
-        balances = tuple(db.execute(
-            "SELECT acct, SUM(amount) FROM postings GROUP BY acct HAVING SUM(amount) <> 0 ORDER BY acct"))
-        counts = tuple(db.execute("SELECT acct, COUNT(*) FROM postings GROUP BY acct ORDER BY acct"))
-        unordered = db.execute("SELECT EXISTS(SELECT 1 FROM (SELECT clock, LAG(clock) OVER (ORDER BY ordinal) AS prior FROM postings) WHERE prior > clock)").fetchone()[0]
-        first = db.execute("SELECT tx, acct, amount, clock FROM postings ORDER BY ordinal LIMIT 1").fetchone()
-        if n:
-            middle = [x[0] for x in db.execute(
-                "SELECT amount FROM postings ORDER BY amount LIMIT ? OFFSET ?",
-                (2 if n % 2 == 0 else 1, (n - 1) // 2))]
-            median_twice = sum(middle) if n % 2 == 0 else 2 * middle[0]
-        else:
-            median_twice = 0
-        histogram = tuple(db.execute("SELECT CASE WHEN amount >= 0 THEN amount/100 ELSE (amount-99)/100 END AS bucket, COUNT(*) FROM postings GROUP BY bucket ORDER BY bucket"))
-        return {"C1": total == refs.total, "C2": n == refs.count,
-                "C3": maximum == refs.maximum, "C4": balances == refs.balances,
-                "C5": counts == refs.counts, "C6": frozenset(a for a, _ in counts) == refs.active,
-                "C7": unique == n, "C8": all(v >= 0 for _, v in balances),
-                "C9": not unordered, "C10": first == refs.first,
-                "C11": median_twice == refs.median_twice, "C12": histogram == refs.histogram}
-    finally:
-        db.close()
+    digest, size = hashlib.sha256(), 0
+    with path.open("xb") as output:
+        for transaction in xs:
+            raw = (json.dumps(posting_document(transaction), separators=(",", ":")) + "\n").encode("utf-8")
+            digest.update(raw)
+            size += len(raw)
+            output.write(raw)
+    return {"sha256": digest.hexdigest(), "bytes": size, "record_count": len(xs)}
+
+
+def write_references(refs: References, path: Path) -> None:
+    values = {
+        "C1": refs.total, "C2": refs.count, "C3": refs.maximum,
+        "C4": refs.balances, "C5": refs.counts, "C6": sorted(refs.active),
+        "C7": True, "C8": True, "C9": True,
+        "C10": posting_document(refs.first) if refs.first is not None else None,
+        "C11": refs.median_twice, "C12": refs.histogram,
+    }
+    document = {"schema": "ppg-posting-references-v1", "denomination": "SINGLE",
+                "amount_unit": "integer_minor_units", "values": values}
+    with path.open("x", encoding="utf-8") as output:
+        json.dump(document, output, sort_keys=True, separators=(",", ":"), allow_nan=False)
+        output.write("\n")
