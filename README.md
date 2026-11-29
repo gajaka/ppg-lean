@@ -1082,6 +1082,13 @@ an independent SQLite implementation recomputes all twelve checks on every
 candidate output. An offsetting change across different accounts must be
 rejected even when the grand total is unchanged.
 
+In the executed batch, transaction IDs `1` and `4097` on account `4095` change
+from `48371, 66387` to `49371, 65387` minor units. The net account change is
+zero. Eight certificates are retained; the histogram is rechecked and its
+change is reported. The wrong-account control is rejected by the evidence
+guard, and the independent SQL check detects the changed account balances.
+See the [executed result](artifacts/batch-revalidation/RESULT.md).
+
 ```sh
 python3 examples/ledger-observables/batch_demo.py --output /tmp/posting-batch-review.json
 ```

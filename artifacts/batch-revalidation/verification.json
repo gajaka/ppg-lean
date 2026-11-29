@@ -1,0 +1,16 @@
+{
+  "status": "PASSED",
+  "case_count": 7,
+  "independent_sql_checks": 8,
+  "post_change_predicate_evaluations_in_SQL": 84,
+  "omitted_false_claims": 0,
+  "both_invalid_evidence_controls_rejected": true,
+  "PPG_direct_scope_equal": true,
+  "source_hashes_match_run": true,
+  "earlier_frozen_studies_unchanged": true,
+  "new_proof_roots": 6,
+  "only_standard_axioms": true,
+  "performance_claim": false,
+  "types_and_units": "Integer minor units, one denomination, final balances only",
+  "trust_boundary": "Lean proof covers the stated typed transformations; Python/SQL/storage adapters remain unverified and their actual outputs are checked."
+}

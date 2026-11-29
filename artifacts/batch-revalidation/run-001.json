@@ -1,0 +1,481 @@
+{
+  "schema": "ppg-posting-batch-scenario-v1",
+  "status": "PASSED_ALL_EXPECTED_CONTROLS",
+  "authored_synthetic_data": true,
+  "rows": 1000000,
+  "accounts": 4096,
+  "denomination": "SINGLE",
+  "amount_unit": "integer_minor_units",
+  "source_sha256": "67d95d0476c34916dd7bf73d7d31c3787e27b0dad4215ed1b5d1fbc19b68dc78",
+  "python": "3.9.6",
+  "sqlite": "3.54.0",
+  "commit": "d38bfff6d503733e31380b1690fe4ae7c5ef83f8",
+  "input_sha256": {
+    "tools/batch_revalidation.py": "44dcc0e5e695727b2a734f33b3ee14f910264090f6b1c3acf5b4b88e96e4ab76",
+    "tools/run_batch_revalidation.py": "3353a52399c155f7f9af52b0bef939334c53d62ca510d62fa179acc89c425b18",
+    "tools/ledger_observables.py": "d045e6ffea06e9040143d914ed78772a00be9d7f30d739e75d01d889b8fb22fd",
+    "tests/test_batch_revalidation.py": "9ba151a28bd3b5056a47a4f57adeced28ebb8c3808c7728d47edd137cda7f40f",
+    "examples/ledger-observables/CompensatingUpdate.lean": "e4ac7ebdf48a5848cd15b9272dd32d59404eb8bc7981c1995c368ba29fc50703",
+    "artifacts/batch-revalidation/proof.json": "cc6d4213663bd517c4ada6a5b9a95ce1fcc040814b86169ddb0eeac6e7e07a36"
+  },
+  "initial_setup_seconds": 2.221538417,
+  "initial_sql_seconds": 2.4610306250000002,
+  "case_execution_seconds": 36.279149375,
+  "compensating_update": {
+    "account_id": 4095,
+    "transaction_ids": [
+      1,
+      4097
+    ],
+    "amounts_before": [
+      48371,
+      66387
+    ],
+    "amounts_after": [
+      49371,
+      65387
+    ],
+    "record_contents_changed": true,
+    "total_and_account_balances_preserved": true
+  },
+  "cases": {
+    "partition_rewrite": {
+      "rows_after": 1000000,
+      "transformation_seconds": 0.9057980409999997,
+      "independent_sql_seconds": 3.017468667,
+      "full_python_seconds": 1.5897116659999995,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "changed_claims": [
+        "C9"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.728411916999999,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7245925829999997,
+          "checked": [
+            "C9",
+            "C10"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C11",
+            "C12"
+          ],
+          "evidence": "validated_permutation"
+        }
+      }
+    },
+    "schema_roundtrip": {
+      "rows_after": 1000000,
+      "transformation_seconds": 1.093993792000001,
+      "independent_sql_seconds": 2.4934467089999988,
+      "full_python_seconds": 0.7268534590000009,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": true
+      },
+      "changed_claims": [],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.3555905829999979,
+          "checked": [],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "evidence": "exact_canonical_projection_equality"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.35429079200000047,
+          "checked": [],
+          "reused": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "evidence": "exact_canonical_projection_equality"
+        }
+      }
+    },
+    "compensating_update": {
+      "rows_after": 1000000,
+      "transformation_seconds": 0.011013999999999413,
+      "independent_sql_seconds": 2.4607205410000006,
+      "full_python_seconds": 0.7252866669999989,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": false
+      },
+      "changed_claims": [
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.5906618749999986,
+          "checked": [
+            "C3",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9"
+          ],
+          "evidence": "same_account_exact_two_posting_update"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.5916308749999999,
+          "checked": [
+            "C3",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [
+            "C1",
+            "C2",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9"
+          ],
+          "evidence": "same_account_exact_two_posting_update"
+        }
+      }
+    },
+    "late_append": {
+      "rows_after": 1000001,
+      "transformation_seconds": 0.003433457999999945,
+      "independent_sql_seconds": 2.4792142920000018,
+      "full_python_seconds": 0.7287154170000001,
+      "oracle_flags": {
+        "C1": false,
+        "C2": false,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": false,
+        "C12": false
+      },
+      "changed_claims": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C9",
+        "C11",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7268896250000019,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7269787500000007,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        }
+      }
+    },
+    "duplicate_delivery": {
+      "rows_after": 1000001,
+      "transformation_seconds": 0.0033856249999999477,
+      "independent_sql_seconds": 2.490654000000003,
+      "full_python_seconds": 0.7319513750000013,
+      "oracle_flags": {
+        "C1": false,
+        "C2": false,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": true,
+        "C7": false,
+        "C8": true,
+        "C9": false,
+        "C10": true,
+        "C11": false,
+        "C12": false
+      },
+      "changed_claims": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C7",
+        "C9",
+        "C11",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7340926249999988,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        },
+        "direct": {
+          "status": "MATCHES_FULL_ORACLE",
+          "seconds": 0.7316705409999997,
+          "checked": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12"
+          ],
+          "reused": [],
+          "evidence": "no_transfer_evidence"
+        }
+      }
+    },
+    "cross_account_offset": {
+      "rows_after": 1000000,
+      "transformation_seconds": 0.010823375000001079,
+      "independent_sql_seconds": 2.490160000000003,
+      "full_python_seconds": 0.7309697079999964,
+      "oracle_flags": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": false,
+        "C5": true,
+        "C6": true,
+        "C7": true,
+        "C8": true,
+        "C9": true,
+        "C10": true,
+        "C11": true,
+        "C12": false
+      },
+      "changed_claims": [
+        "C4",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Offsetting amounts on different accounts do not preserve account balances",
+          "seconds": 0.34546616600000135,
+          "checked": null,
+          "reused": []
+        },
+        "direct": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Offsetting amounts on different accounts do not preserve account balances",
+          "seconds": 0.35419350000000094,
+          "checked": null,
+          "reused": []
+        }
+      }
+    },
+    "lost_partition": {
+      "rows_after": 937500,
+      "transformation_seconds": 0.933826707999998,
+      "independent_sql_seconds": 2.8325391249999967,
+      "full_python_seconds": 1.4817857500000002,
+      "oracle_flags": {
+        "C1": false,
+        "C2": false,
+        "C3": true,
+        "C4": false,
+        "C5": false,
+        "C6": false,
+        "C7": true,
+        "C8": true,
+        "C9": false,
+        "C10": false,
+        "C11": false,
+        "C12": false
+      },
+      "changed_claims": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C6",
+        "C9",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "methods": {
+        "ppg": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Actual output is not an exact-record permutation",
+          "seconds": 0.6578961250000006,
+          "checked": null,
+          "reused": []
+        },
+        "direct": {
+          "status": "TRANSFER_REJECTED",
+          "reason": "Actual output is not an exact-record permutation",
+          "seconds": 0.6563122920000026,
+          "checked": null,
+          "reused": []
+        }
+      }
+    }
+  },
+  "PPG_equals_equal_information_direct_scope": true,
+  "PPG_exclusive_advantage": false,
+  "performance_benchmark": false,
+  "limits": [
+    "Synthetic, not customer/production data",
+    "Single denomination only",
+    "Final balances, not running balances or accounting/regulatory validity",
+    "Python/SQLite/storage adapters not formally verified or extracted from Lean",
+    "SQL INTEGER bounds checked; universal Lean model uses mathematical integers",
+    "Times are diagnostic; one run does not establish performance superiority"
+  ]
+}
