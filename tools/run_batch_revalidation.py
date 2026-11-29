@@ -53,7 +53,7 @@ def json_oracle(xs, name, snapshot_dir, documents, references, keep_snapshots):
                "verification_seconds": verification_seconds}
     if not keep_snapshots:
         snapshot.unlink()
-    return result["flags"], receipt
+    return {c: result["flags"][c] for c in CERTS}, receipt
 
 
 def run(rows: int, accounts: int, output: Path, keep_snapshots: bool = False):
